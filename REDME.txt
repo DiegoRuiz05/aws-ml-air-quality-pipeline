@@ -1,0 +1,103 @@
+# Air Quality Machine Learning Pipeline
+
+## Descrição do Projeto
+
+O objetivo do trabalho é construir uma esteira de aprendizado de máquina utilizando o dataset Beijing Multi-Site Air Quality Data, realizando todas as etapas fundamentais de um pipeline de Machine Learning.
+
+O projeto inclui:
+
+- Carregamento e análise da base de dados;
+- Estatísticas descritivas;
+- Transformações em colunas e linhas;
+- Tratamento de dados;
+- Separação dos dados em treino, validação e teste;
+- Treinamento de modelo de Machine Learning;
+- Avaliação do modelo utilizando matriz de confusão e acurácia;
+- Realização de predição final.
+
+O modelo utilizado foi o RandomForestClassifier da biblioteca Scikit-learn.
+
+---
+
+## Tecnologias Utilizadas
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- AWS SageMaker
+
+---
+
+## Dataset Utilizado
+
+Beijing Multi-Site Air Quality Data:
+
+https://archive.ics.uci.edu/dataset/501/beijing+multi+site+air+quality+data
+
+---
+
+## Como Reproduzir a Execução do Projeto
+
+### 1. Baixar o Dataset
+
+Acesse o link do dataset e faça o download do arquivo ZIP:
+
+https://archive.ics.uci.edu/dataset/501/beijing+multi+site+air+quality+data
+
+---
+
+### 2. Extrair os Arquivos
+
+Após baixar o ZIP, extraia os arquivos em seu computador.
+
+Escolha um dos arquivos CSV disponíveis, por exemplo:
+
+```text
+PRSA_Data_Aotizhongxin_20130301-20170228.csv
+```
+
+---
+
+### 3. Abrir o AWS SageMaker
+
+Acesse o ambiente do AWS SageMaker Studio ou SageMaker Lab.
+
+Crie um novo notebook utilizando Python 3.
+
+---
+
+### 4. Fazer Upload do Dataset
+
+No painel lateral do SageMaker:
+
+- Clique em Upload;
+- Envie o arquivo CSV escolhido;
+- Certifique-se de que o arquivo esteja na mesma pasta do notebook.
+
+---
+
+### 5. Instalar as Bibliotecas Necessárias
+
+Execute o seguinte comando no notebook:
+
+```python
+pip install pandas numpy scikit-learn matplotlib seaborn
+```
+
+---
+
+### 6. Executar o Notebook
+
+Abra o notebook `.ipynb` do projeto e execute todas as células em ordem.
+
+O notebook irá:
+
+- carregar os dados;
+- realizar o tratamento;
+- treinar o modelo;
+- gerar a matriz de confusão;
+- apresentar a acurácia;
+- realizar uma predição final.
